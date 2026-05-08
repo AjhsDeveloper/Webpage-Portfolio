@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: url(../images/GAMING.jpg);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 1.2s ease-in;
+}
+
+.container {
+    text-align: center;
+    max-width: 800px;
+    padding: 40px;
+    animation: fadeUp 1s ease forwards;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #ff9500;
+    margin-bottom: 20px;
+    animation: fadeUp 1.2s ease forwards;
+}
+
+p {
+    opacity: 0.9;
+    margin-bottom: 30px;
+    font-weight: bold;
+    animation: fadeUp 1.4s ease forwards;
+}
+
+.games {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.card {
+    font-weight: bold;
+    padding: 15px 25px;
+    background: linear-gradient(135deg, #000000, #ff6a00);
+    border: 1px solid #000000;
+    border-radius: 20px;
+    transition: 0.3s;
+    cursor: pointer;
+    animation: fadeUp 1.6s ease forwards;
+}
+
+.card:hover {
+    background: linear-gradient(135deg, #000000, #ff3c00, #ff9500);
+    color: black;
+    transform: scale(1.1);
+}
+
+.back {
+    font-weight: bolder;
+    text-decoration: none;
+    color: white;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #000000 40%, #ff4d00 100%);
+    border-radius: 20px;
+    transition: 0.3s;
+    display: inline-block;
+    animation: fadeUp 1.8s ease forwards;
+}
+
+.back:hover {
+    background: linear-gradient(135deg, #000000, #ff6a00);
+    color: black;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    .games {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 250px;
+        text-align: center;
+    }
+}

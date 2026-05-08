@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+    animation: fadeIn 1s ease-in-out;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: url(../images/background.jpg); background-repeat: no-repeat;
+    box-shadow: 0 0 10px rgba(0,0,255,0.3);
+    animation: fadeDown 0.8s ease-in-out;
+}
+
+.logo a {
+    display: inline-block;
+}
+
+.logo img {
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    width: auto;
+    display: block;
+    transition: 0.3s;
+}
+
+.logo img:hover {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 8px #0a84ff);
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.nav a {
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin: 5px 10px;
+    text-decoration: none;
+    color: #ccc;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    background: #0a84ff;
+    color: black;
+}
+
+.album-section {
+    padding: 80px 20px 60px;
+    text-align: center;
+    animation: fadeUp 1s ease-in-out;
+}
+
+.album-section h1 {
+    margin-bottom: 50px;
+    font-size: 32px;
+}
+
+.album-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 50px;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding-top: 30px;
+}
+
+.card {
+    background: #111;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+    animation: fadeUp 0.8s ease-in-out;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0,0,255,0.6);
+}
+
+.card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.card p {
+    padding: 14px;
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.pagination {
+    margin-top: 60px;
+    animation: fadeUp 1s ease-in-out;
+}
+
+.pagination a {
+    display: inline-block;
+    margin: 5px;
+    padding: 10px 15px;
+    background: #111;
+    color: #0a84ff;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.pagination a:hover {
+    background: #0a84ff;
+    color: black;
+}
+
+.pagination .active {
+    background: #0a84ff;
+    color: black;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .album-section {
+        padding: 60px 15px 40px;
+    }
+
+    .album-section h1 {
+        font-size: 26px;
+        margin-bottom: 35px;
+    }
+
+    .album-container {
+        gap: 30px;
+    }
+
+    .card img {
+        height: 200px;
+    }
+
+    .nav a {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .album-container {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 20px;
+    }
+
+    .card img {
+        height: 160px;
+    }
+}

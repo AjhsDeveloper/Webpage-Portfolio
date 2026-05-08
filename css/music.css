@@ -1,0 +1,335 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: url(../images/FeE9wp.jpeg) no-repeat center center/cover;
+    color: white;
+    min-height: 100vh;
+    line-height: 1.6;
+    animation: fadeIn 1s ease-in;
+}
+
+.nav {
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    animation: fadeDown 1s ease;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.1) rotate(6deg);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.links a {
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+    font-size: 1rem;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background: #0ea5e9;
+    transition: 0.3s ease;
+}
+
+.links a:hover {
+    color: #0ea5e9;
+}
+
+.links a:hover::after {
+    width: 100%;
+}
+
+.music {
+    max-width: 1250px;
+    margin: auto;
+    padding: 130px 6% 70px;
+    text-align: center;
+}
+
+.music h1 {
+    color: rgb(0, 68, 255);
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    margin-bottom: 25px;
+    animation: fadeUp 1s ease;
+}
+
+.genres {
+    margin-bottom: 50px;
+    animation: fadeUp 1.2s ease;
+}
+
+.genres h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.genres p {
+    font-size: 1.05rem;
+    font-weight: 600;
+    opacity: 0.9;
+}
+
+.favorite-artist {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+    margin-bottom: 60px;
+    border-radius: 24px;
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    animation: fadeUp 1.4s ease;
+    transition: 0.4s ease;
+}
+
+.favorite-artist:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 25px rgba(14, 165, 233, 0.5);
+}
+
+.favorite-artist img {
+    width: 220px;
+    height: 220px;
+    border-radius: 20px;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.favorite-artist img:hover {
+    transform: scale(1.03);
+}
+
+.fav-info {
+    text-align: left;
+}
+
+.fav-info h2 {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+.fav-info h3 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #0ea5e9;
+}
+
+.fav-info p {
+    opacity: 0.9;
+    font-size: 1rem;
+}
+
+.music-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.artist-card {
+    padding: 22px;
+    border-radius: 22px;
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(10px);
+    transition: 0.4s ease;
+    animation: fadeUp 1s ease forwards;
+    overflow: hidden;
+}
+
+.artist-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 0 22px rgba(14, 165, 233, 0.45);
+}
+
+.artist-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-bottom: 18px;
+    transition: 0.4s ease;
+}
+
+.artist-card:hover img {
+    transform: scale(1.05);
+}
+
+.artist-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+}
+
+.artist-card p {
+    opacity: 0.9;
+    font-size: 1rem;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 50px;
+    padding: 12px 26px;
+    border-radius: 30px;
+    border: 1px solid white;
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+    transition: 0.3s ease;
+    animation: fadeUp 1.6s ease;
+}
+
+.back:hover {
+    background: white;
+    color: black;
+    transform: translateY(-4px);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 900px) {
+    .favorite-artist {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .fav-info {
+        text-align: center;
+    }
+
+    .favorite-artist img {
+        width: 180px;
+        height: 180px;
+    }
+
+    .artist-card img {
+        height: 240px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .links {
+        justify-content: center;
+    }
+
+    .music {
+        padding-top: 150px;
+    }
+
+    .genres h2 {
+        font-size: 1.7rem;
+    }
+
+    .fav-info h3 {
+        font-size: 1.6rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .links {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .links a {
+        width: 100%;
+        text-align: center;
+    }
+
+    .music {
+        padding: 170px 5% 60px;
+    }
+
+    .favorite-artist {
+        padding: 20px;
+    }
+
+    .favorite-artist img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .artist-card img {
+        height: 220px;
+    }
+
+    .back {
+        width: 100%;
+        text-align: center;
+    }
+}

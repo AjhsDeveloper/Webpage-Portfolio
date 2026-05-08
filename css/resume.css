@@ -1,0 +1,307 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #6187be;
+    color: #000000;
+}
+
+.nav {
+    background: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+    width: 800px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.nav-logo {
+    font-weight: bolder;
+    font-size: 1.1rem;
+    color: #369bc4;
+}
+
+.nav-links {
+    display: inline-flex;
+}
+
+.nav-link {
+    margin-left: 50px;
+}
+
+.nav-link a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.nav-link a:hover {
+    color: #2fabdb;
+}
+
+.container {
+    width: 800px;
+    margin: 100px auto;
+    background: #ffffff;
+    padding: 30px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.name {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.title {
+    font-size: 16px;
+    color: #777;
+}
+
+.section {
+    margin-bottom: 25px;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #2fabdb;
+    padding-bottom: 10px;
+}
+
+.section-content {
+    font-size: 14px;
+}
+
+.item {
+    margin-bottom: 15px;
+}
+
+.item-title {
+    font-weight: bold;
+}
+
+.item-subtitle {
+    font-size: 14px;
+    color: #666;
+}
+
+.item-text {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.skill {
+    background: #e6e9ef;
+    padding: 6px 10px;
+    margin: 5px 5px 0 0;
+    font-size: 13px;
+}
+
+.footer {
+    margin-top: 20px;
+    font-size: 14px;
+    text-align: center;
+    color: #555;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-up {
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards;
+}
+
+.nav {
+    background: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+    max-width: 800px;
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.nav-logo {
+    font-weight: bolder;
+    font-size: 1.1rem;
+    color: #369bc4;
+}
+
+.nav-links {
+    display: flex;
+}
+
+.nav-link {
+    margin-left: 30px;
+}
+
+.nav-link a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.nav-link a:hover {
+    color: #2fabdb;
+}
+
+.container {
+    max-width: 800px;
+    width: 90%;
+    margin: 80px auto;
+    background: #ffffff;
+    padding: 30px;
+    animation: fadeUp 0.8s ease;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.name {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.title {
+    font-size: 16px;
+    color: #777;
+}
+
+.section {
+    margin-bottom: 25px;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #2fabdb;
+    padding-bottom: 10px;
+}
+
+.section-content {
+    font-size: 14px;
+}
+
+.item {
+    margin-bottom: 15px;
+}
+
+.item-title {
+    font-weight: bold;
+}
+
+.item-subtitle {
+    font-size: 14px;
+    color: #666;
+}
+
+.item-text {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.skill {
+    background: #e6e9ef;
+    padding: 6px 10px;
+    margin: 5px 5px 0 0;
+    font-size: 13px;
+}
+
+.footer {
+    margin-top: 20px;
+    font-size: 14px;
+    text-align: center;
+    color: #555;
+}
+
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nav-link {
+        margin: 10px 0;
+    }
+
+    .container {
+        margin: 50px auto;
+        padding: 20px;
+    }
+
+    .name {
+        font-size: 22px;
+    }
+
+    .section-title {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 15px;
+    }
+
+    .name {
+        font-size: 20px;
+    }
+
+    .title {
+        font-size: 14px;
+    }
+
+    .nav-link a {
+        font-size: 0.9rem;
+    }
+}
